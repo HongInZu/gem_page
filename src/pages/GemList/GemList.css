@@ -1,0 +1,310 @@
+.gem-list-page {
+  min-height: 100vh;
+  background: #201C15;
+  padding-top: 80px;
+}
+
+/* Hero Section */
+.hero-section {
+  padding: 4rem 2rem 3rem;
+  text-align: center;
+  background: linear-gradient(
+    180deg,
+    rgba(32, 28, 21, 1) 0%,
+    rgba(32, 28, 21, 0.95) 50%,
+    rgba(26, 24, 20, 1) 100%
+  );
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(
+    circle,
+    rgba(209, 175, 116, 0.08) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-title-en {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 600;
+  color: #D1AF74;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.hero-title-zh {
+  font-family: 'Noto Sans TC', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 300;
+  color: rgba(245, 240, 232, 0.7);
+  letter-spacing: 0.3em;
+}
+
+.hero-description {
+  font-family: 'Noto Sans TC', sans-serif;
+  font-size: 1rem;
+  color: rgba(245, 240, 232, 0.6);
+  line-height: 1.8;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.hero-decoration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.decoration-line {
+  width: 80px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(209, 175, 116, 0.5) 50%,
+    transparent 100%
+  );
+}
+
+.decoration-icon {
+  color: #D1AF74;
+  font-size: 1rem;
+  opacity: 0.7;
+}
+
+/* Gems Section */
+.gems-section {
+  padding: 3rem 0;
+  background: #201C15;
+}
+
+.gems-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.gems-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+/* No Results */
+.no-results {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.no-results-icon {
+  font-size: 4rem;
+  display: block;
+  margin-bottom: 1.5rem;
+  opacity: 0.5;
+}
+
+.no-results-title {
+  font-family: 'Noto Sans TC', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #F5F0E8;
+  margin-bottom: 0.5rem;
+}
+
+.no-results-text {
+  font-family: 'Noto Sans TC', sans-serif;
+  font-size: 0.9rem;
+  color: rgba(245, 240, 232, 0.5);
+}
+
+/* Featured Section */
+.featured-section {
+  padding: 5rem 0;
+  background: linear-gradient(180deg, #1a1814 0%, #201C15 100%);
+  border-top: 1px solid rgba(209, 175, 116, 0.1);
+}
+
+.featured-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.featured-content {
+  text-align: center;
+}
+
+.featured-title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 3rem;
+}
+
+.featured-title-en {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #D1AF74;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.featured-title-zh {
+  font-family: 'Noto Sans TC', sans-serif;
+  font-size: 1rem;
+  font-weight: 300;
+  color: rgba(245, 240, 232, 0.6);
+  letter-spacing: 0.2em;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.featured-item {
+  padding: 2rem 1.5rem;
+  background: rgba(245, 240, 232, 0.02);
+  border: 1px solid rgba(209, 175, 116, 0.1);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.featured-item:hover {
+  background: rgba(209, 175, 116, 0.05);
+  border-color: rgba(209, 175, 116, 0.3);
+  transform: translateY(-5px);
+}
+
+.featured-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.featured-item-title {
+  font-family: 'Noto Sans TC', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #F5F0E8;
+  margin-bottom: 0.75rem;
+}
+
+.featured-item-text {
+  font-family: 'Noto Sans TC', sans-serif;
+  font-size: 0.85rem;
+  color: rgba(245, 240, 232, 0.5);
+  line-height: 1.6;
+}
+
+/* Mobile Styles */
+@media (max-width: 968px) {
+  .gem-list-page {
+    padding-top: 70px;
+  }
+
+  .hero-section {
+    padding: 3rem 1.5rem 2rem;
+  }
+
+  .hero-title-en {
+    font-size: 2.25rem;
+  }
+
+  .hero-title-zh {
+    font-size: 1rem;
+  }
+
+  .featured-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .gems-container {
+    padding: 0 1rem;
+  }
+
+  .gems-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .hero-title-en {
+    font-size: 1.75rem;
+    letter-spacing: 0.05em;
+  }
+
+  .hero-title-zh {
+    font-size: 0.9rem;
+    letter-spacing: 0.2em;
+  }
+
+  .hero-description {
+    font-size: 0.9rem;
+  }
+
+  .featured-section {
+    padding: 3rem 0;
+  }
+
+  .featured-title-en {
+    font-size: 1.5rem;
+  }
+
+  .featured-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .featured-item {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    padding: 2rem 1rem 1.5rem;
+  }
+
+  .hero-title-en {
+    font-size: 1.5rem;
+  }
+
+  .gems-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .decoration-line {
+    width: 50px;
+  }
+}
